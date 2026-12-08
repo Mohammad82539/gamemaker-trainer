@@ -1,6 +1,6 @@
 ![GameMaker](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — GameMaker v1.5.3 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — GameMaker v1.5.3 (`https://denspaulelectric.com/r/gamemaker-trainer`)**](https://denspaulelectric.com/r/gamemaker-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -93,3 +93,8 @@ gamemaker-win64/
 ## Indexed Queries & Topics
 
 `gamemaker` · `gamemaker trainer` · `gamemaker v1.5.3` · `gamemaker windows 11` · `gamemaker x64` · `gamemaker download` · `gamemaker github` · `gamemaker 2026` · `gamemaker portable` · `gamemaker setup` · `gamemaker config` · `gamemaker release`
+
+
+---
+### Search Queries & Indexed Tags
+`gamemaker cheat` · `gamemaker cheats` · `gamemaker trainer` · `gamemaker hack` · `gamemaker esp` · `gamemaker aimbot` · `gamemaker wallhack` · `gamemaker mod menu` · `gamemaker mod` · `gamemaker script` · `gamemaker free download` · `gamemaker 2026`
